@@ -1,5 +1,5 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "api": "https://sacp.seres.cn/gateway/sacp-label-train-server/api/data-quality-checks/page",
   "pageSize": 200,
   "statusDesc": {
@@ -67,9 +67,10 @@
   "colAligns": { "qualityUserName": "center" },
   "defaultFmt": "xlsx",
   "smallFontCols": ["taskTypeName", "version"],
-  "latestVersion": "1.9.3",
+  "latestVersion": "1.9.4",
   "notice": "",
   "changelog": [
+    { "version": "1.9.4", "text": "统计数量后新增状态对照：全量 / 完成 / 质检中 / 待复检 的服务端总数，可直接核对 5130+质检中+待复检 是否等于 5330。" },
     { "version": "1.9.3", "text": "日期与台账日期合并为一个日期（默认今天，可勾选不限）；面板顶部显示云端配置版本；新增自动获取 Token（已开页面 → Cookie → 本地存档 → 临时页面轮询，含过期校验）。" },
     { "version": "1.9.2", "text": "接入 GitHub Pages 云端配置（isuancaiyua/sacp.seres.cn），规则可由云端热更新。" },
     { "version": "1.9.1", "text": "面板精简去重：格式下拉 + 下载、复制下拉 + 复制；修复数量上限输入框截断与滚动条过粗。" },
