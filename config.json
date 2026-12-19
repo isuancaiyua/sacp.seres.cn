@@ -1,5 +1,5 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "api": "https://sacp.seres.cn/gateway/sacp-label-train-server/api/data-quality-checks/page",
   "pageSize": 200,
   "statusDesc": {
