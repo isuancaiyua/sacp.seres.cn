@@ -1,0 +1,71 @@
+{
+  "version": "1.9.1",
+  "api": "https://sacp.seres.cn/gateway/sacp-label-train-server/api/data-quality-checks/page",
+  "pageSize": 200,
+  "statusDesc": {
+    "1": "质检中",
+    "2": "质检通过",
+    "3": "质检不通过",
+    "4": "待复检",
+    "6": "通过含告警"
+  },
+  "exportBlankStatus": ["1", "4"],
+  "categories": {
+    "done": {
+      "label": "完成",
+      "statusList": [2, 3, 6],
+      "timeField": "finishTime",
+      "earlyStopByDate": true
+    },
+    "checking": {
+      "label": "质检中",
+      "statusList": [1],
+      "timeField": "claimTime",
+      "earlyStopByDate": false
+    },
+    "recheck": {
+      "label": "待复检",
+      "statusList": [4],
+      "timeField": "claimTime",
+      "earlyStopByDate": false
+    },
+    "all": {
+      "label": "全量",
+      "statusList": null,
+      "timeField": "finishTime",
+      "timeFallbackField": "claimTime",
+      "earlyStopByDate": false
+    }
+  },
+  "specCode": {
+    "driving": "OCC_DRIVING_PRELABEL_TRAIN_1.0.0",
+    "default": "OCC_PRELABEL_TRAIN_1.0.0",
+    "drivingKeyword": "DRIVING"
+  },
+  "link": {
+    "base": "https://sacp.seres.cn/vector/",
+    "sourceType": "Train",
+    "mode": "View"
+  },
+  "columns": [
+    { "key": "date", "title": "日期", "width": 12 },
+    { "key": "datasetName", "title": "数据集名称", "width": 42 },
+    { "key": "taskTypeName", "title": "任务类型", "width": 20.71 },
+    { "key": "version", "title": "版本", "width": 8 },
+    { "key": "link", "title": "任务链接", "width": 17.86 },
+    { "key": "qualityUserName", "title": "质检员", "width": 12.14 },
+    { "key": "qualityStatusDesc", "title": "质检状态", "width": 14 }
+  ],
+  "fontName": "Arial",
+  "fontSizes": {
+    "date": 10,
+    "datasetName": 10,
+    "taskTypeName": 9,
+    "version": 9,
+    "qualityUserName": 10
+  },
+  "colAligns": { "qualityUserName": "center" },
+  "defaultFmt": "xlsx",
+  "notice": "",
+  "changelog": []
+}
