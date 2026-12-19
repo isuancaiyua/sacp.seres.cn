@@ -1,5 +1,5 @@
 {
-  "version": "1.9.4",
+  "version": "1.9.5",
   "api": "https://sacp.seres.cn/gateway/sacp-label-train-server/api/data-quality-checks/page",
   "pageSize": 200,
   "statusDesc": {
@@ -67,9 +67,10 @@
   "colAligns": { "qualityUserName": "center" },
   "defaultFmt": "xlsx",
   "smallFontCols": ["taskTypeName", "version"],
-  "latestVersion": "1.9.4",
+  "latestVersion": "1.9.5",
   "notice": "",
   "changelog": [
+    { "version": "1.9.5", "text": "统计数量后新增「状态分布」：列出本次结果里每个原始状态码 + 服务器返回的状态文案 + 条数，未登记的状态码标 ⚠️，用于核对「质检不通过」等文案/码是否一致。" },
     { "version": "1.9.4", "text": "统计数量后新增状态对照：全量 / 完成 / 质检中 / 待复检 的服务端总数，可直接核对 5130+质检中+待复检 是否等于 5330。" },
     { "version": "1.9.3", "text": "日期与台账日期合并为一个日期（默认今天，可勾选不限）；面板顶部显示云端配置版本；新增自动获取 Token（已开页面 → Cookie → 本地存档 → 临时页面轮询，含过期校验）。" },
     { "version": "1.9.2", "text": "接入 GitHub Pages 云端配置（isuancaiyua/sacp.seres.cn），规则可由云端热更新。" },
